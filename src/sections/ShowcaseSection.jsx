@@ -62,10 +62,10 @@ const ShowcaseSection = () => {
                     {/* Right */}
                     <div className='project-list-wrapper overflow-hidden '>
                         <div className='project' ref={project2Ref}>
-                            <div className='image-wrapper xl:w-[60%] bg-[#ffefdb] flex justify-center items-center mx-auto p-1'>
-                                <img src="/images/rahti-3.png" alt="Library Management Platform" />
+                            <div className='image-wrapper bg-[#ffefdb] '>
+                                <img src="/images/rahti-4.png" alt="Library Management Platform" />
                             </div>
-                            <h2 className='flex justify-center items-center mx-auto'>Rahti Store - E-commerce</h2>
+                            <h2 className='flex justify-center items-center mx-auto'>Rahti Store - E-commerce Website</h2>
 
                         </div>
                         <div className='project' ref={project3Ref}>
