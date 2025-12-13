@@ -65,7 +65,7 @@ const ShowcaseSection = () => {
                             <div className='image-wrapper bg-[#ffefdb] '>
                                 <img src="/images/rahti-4.png" alt="Library Management Platform" />
                             </div>
-                            <h2 className='flex justify-center items-center mx-auto'>Rahti Store - E-commerce Website</h2>
+                            <h2 className='flex'>Rahti Store - E-commerce Website</h2>
 
                         </div>
                         <div className='project' ref={project3Ref}>
