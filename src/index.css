@@ -191,16 +191,36 @@ section {
     .project-list-wrapper {
       @apply flex md:flex-row flex-col xl:flex-col gap-10 xl:w-[40%];
 
+      .project {
+        @apply cursor-pointer;
+      }
+
       .image-wrapper {
-        @apply xl:h-[37vh] md:h-52 lg:h-72 h-64 relative rounded-xl xl:px-5 2xl:px-12 py-0;
+        @apply xl:h-[32vh] md:h-52 lg:h-72 h-64 relative rounded-xl xl:px-5 2xl:px-12 py-0 overflow-hidden;
       }
 
       img {
-        @apply w-full h-full object-contain rounded-xl;
+        @apply w-full h-full object-contain rounded-xl transition-transform duration-500 group-hover:scale-105;
+      }
+
+      .content {
+        @apply mt-5 flex justify-between items-start gap-4;
+
+        .text {
+          @apply flex flex-col gap-2;
+        }
       }
 
       h2 {
-        @apply text-lg md:text-xl lg:text-2xl font-semibold mt-5;
+        @apply text-lg md:text-xl font-bold text-white transition-colors duration-300 group-hover:text-blue-50;
+      }
+
+      p {
+        @apply text-sm text-white-50 leading-relaxed;
+      }
+
+      .icon-arrow {
+        @apply size-6 text-white-50 transition-all duration-300 group-hover:text-white group-hover:translate-x-1;
       }
     }
   }

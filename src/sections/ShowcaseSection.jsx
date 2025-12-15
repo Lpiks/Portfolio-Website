@@ -61,19 +61,29 @@ const ShowcaseSection = () => {
                     </div>
                     {/* Right */}
                     <div className='project-list-wrapper overflow-hidden '>
-                        <div className='project' ref={project2Ref}>
+                        <div className='project group' ref={project2Ref}>
                             <div className='image-wrapper bg-[#ffefdb] '>
                                 <img src="/images/rahti-4.png" alt="Library Management Platform" />
                             </div>
-                            <h2 className='flex'>Rahti Store - E-commerce Website</h2>
-
-                        </div>
-                        <div className='project' ref={project3Ref}>
-                            <div className='image-wrapper bg-[#ffe7db]'>
-                                <img src="/images/project3.png" alt="YC Directory" />
+                            <div className="content">
+                                <div className="text">
+                                    <h2 className='flex'>Rahti Store - E-commerce Website</h2>
+                                    <p>A modern e-commerce platform designed for library management and digital resources.</p>
+                                </div>
+                                <img src="/images/arrow-right.svg" className="icon-arrow" alt="arrow" />
                             </div>
-                            <h2> YC Directory - A Startup Showcase App</h2>
-
+                        </div>
+                        <div className='project group' ref={project3Ref}>
+                            <div className='image-wrapper bg-[#ffe7db]'>
+                                <img src="/images/eco-store.png" alt="Eco-Friendly Store" />
+                            </div>
+                            <div className="content">
+                                <div className="text">
+                                    <h2> Eco-Friendly Store</h2>
+                                    <p>A sustainable shopping application promoting organic and earth-friendly products.</p>
+                                </div>
+                                <img src="/images/arrow-right.svg" className="icon-arrow" alt="arrow" />
+                            </div>
                         </div>
                     </div>
 
