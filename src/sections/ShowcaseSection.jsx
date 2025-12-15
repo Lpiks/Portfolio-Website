@@ -49,21 +49,21 @@ const ShowcaseSection = () => {
                     {/* Left */}
                     <div className='first-project-wrapper' ref={project1Ref}>
                         <div>
-                            <img src="/images/project1.png" alt="Ryde" />
+                            <img src="/images/eco-app.png" alt="Eco App" />
                         </div>
                         <div className='text-content'>
-                            <h2>On-demand Rides Made Simple With a powerful, User-Friendly App called Ryde</h2>
+                            <h2>Sustainable Shopping Made Simple With a powerful, User-Friendly App called Eco-Store</h2>
                             <p className='text-white-50 md:text-xl'>
                                 An app built with React Native, Expo, & TailwindCSS for a fast,
-                                user-friendly experience.
+                                eco-friendly shopping experience.
                             </p>
                         </div>
                     </div>
                     {/* Right */}
                     <div className='project-list-wrapper overflow-hidden '>
                         <div className='project group' ref={project2Ref}>
-                            <div className='image-wrapper bg-[#ffefdb] '>
-                                <img src="/images/rahti-4.png" alt="Library Management Platform" />
+                            <div className='image-wrapper  bg-[#FFFFFF] '>
+                                <img src="/images/rahti-4.png" alt="Rahti Store - E-commerce Website" />
                             </div>
                             <div className="content">
                                 <div className="text">
@@ -74,8 +74,8 @@ const ShowcaseSection = () => {
                             </div>
                         </div>
                         <div className='project group' ref={project3Ref}>
-                            <div className='image-wrapper bg-[#ffe7db]'>
-                                <img src="/images/eco-store.png" alt="Eco-Friendly Store" />
+                            <div className='image-wrapper bg-[#FFFFFF]'>
+                                <img src="/images/eco-store1.png" alt="Eco-Friendly Store" />
                             </div>
                             <div className="content">
                                 <div className="text">
